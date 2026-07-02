@@ -18,12 +18,51 @@ public class Transaksi {
         hitungTotal();
     }
 
-    // Menghitung total biaya
+    // Method menghitung total biaya
     public void hitungTotal() {
         totalBayar = alat.getHargaSewa() * lamaSewa;
     }
 
-    // Menampilkan transaksi
+    // Getter
+    public String getIdTransaksi() {
+        return idTransaksi;
+    }
+
+    public Penyewa getPenyewa() {
+        return penyewa;
+    }
+
+    public Alat getAlat() {
+        return alat;
+    }
+
+    public int getLamaSewa() {
+        return lamaSewa;
+    }
+
+    public double getTotalBayar() {
+        return totalBayar;
+    }
+
+    // Setter
+    public void setIdTransaksi(String idTransaksi) {
+        this.idTransaksi = idTransaksi;
+    }
+
+    public void setPenyewa(Penyewa penyewa) {
+        this.penyewa = penyewa;
+    }
+
+    public void setAlat(Alat alat) {
+        this.alat = alat;
+    }
+
+    public void setLamaSewa(int lamaSewa) {
+        this.lamaSewa = lamaSewa;
+        hitungTotal();
+    }
+
+    // Menampilkan data transaksi
     public void tampilTransaksi() {
         System.out.println("==============================");
         System.out.println("ID Transaksi : " + idTransaksi);
@@ -31,5 +70,6 @@ public class Transaksi {
         System.out.println("Nama Alat    : " + alat.getNamaAlat());
         System.out.println("Lama Sewa    : " + lamaSewa + " Hari");
         System.out.println("Total Bayar  : Rp " + totalBayar);
+        System.out.println("==============================");
     }
 }
